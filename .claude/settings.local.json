@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(# Move all Python files out of src/ wrappers, then remove empty src/ dirs\n\n# shared/agent-core: src/agent_core/* → agent-core/*\ncp -r shared/agent-core/src/agent_core/* shared/agent-core/ && rm -rf shared/agent-core/src\n\n# shared/common: src/common/* → common/*\ncp -r shared/common/src/common/* shared/common/ && rm -rf shared/common/src\n\n# academic\ncp -r academic/infra/src/academic_infra/* academic/infra/ && rm -rf academic/infra/src\ncp -r academic/retrieval/src/academic_retrieval/* academic/retrieval/ && rm -rf academic/retrieval/src\ncp -r academic/ai/src/academic_ai/* academic/ai/ && rm -rf academic/ai/src\n\n# product\ncp -r product/infra/src/product_infra/* product/infra/ && rm -rf product/infra/src\ncp -r product/retrieval/src/product_retrieval/* product/retrieval/ && rm -rf product/retrieval/src\ncp -r product/ai/src/product_ai/* product/ai/ && rm -rf product/ai/src)",
+      "Bash(npm install:*)",
+      "Bash(npx next:*)"
+    ]
+  }
+}

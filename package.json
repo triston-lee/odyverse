@@ -1,0 +1,9 @@
+{
+  "name": "odyverse-web",
+  "private": true,
+  "workspaces": [
+    "shared/web-core",
+    "academic/web",
+    "product/web"
+  ]
+}
